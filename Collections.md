@@ -1,0 +1,1 @@
+A collection is a database object containing links to files uploaded to estuary. It's a way for a user to organize their files in a directory-ish structure. For more information about collections see the [Working with Collections](https://docs.estuary.tech/tutorial-working-with-collections) tutorial.
