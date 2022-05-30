@@ -1,1 +1,1 @@
-The Estuary Staging instance is a box designed to be a full end-to-end testing ground for changes made to estuary. You can check out the API at `staging.estuary.tech:3004`. If you need an API token, head over to our slack (Filecoin > #ecosystem-dev) and request one!
+The Estuary Staging instance is a box designed to be a full end-to-end testing ground for changes made to estuary. You can check out the API at [`staging.estuary.tech:3004`](http://staging.estuary.tech:3004). If you need an API token, head over to our slack (Filecoin > #ecosystem-dev) and request one!
