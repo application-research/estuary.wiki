@@ -1,6 +1,6 @@
 Welcome to the estuary wiki!
 
-# How to get started
+# Getting started
 1. [Set up and run your own Estuary Node](https://github.com/application-research/estuary/wiki/Setting-up-your-Estuary-Node)
 1. Go through the Estuary Docs Tutorial:
     * [Get an API key](https://docs.estuary.tech/tutorial-get-an-api-key)
